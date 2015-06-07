@@ -12,4 +12,8 @@ In our [mapper](https://github.com/krl22785/HMDA-Analysis/blob/master/AverageMor
 * key: ('state', 'msa', 'county', 'census tract', 'year')
 * value: ('loan amount', 1) 
 
-We kept these attributes in the key as it will allow for easy grouping once the processing is complete.  The [reducer](https://github.com/krl22785/HMDA-Analysis/blob/master/AverageMortgage/reduce.py) sums up 'loan amount' and 1 (count) to provide a total mortgage amount and the unique count of originated mortgages for each unique key.   
+We kept these attributes in the key as it will allow for easy grouping once the processing is complete.  The [reducer](https://github.com/krl22785/HMDA-Analysis/blob/master/AverageMortgage/reduce.py) sums up 'loan amount' and 1 (count) to provide a total mortgage amount and the unique count of originated mortgages for each unique key. 
+
+Here is an example of the output for year 2007: 
+
+![Image1](https://github.com/krl22785/HMDA-Analysis/blob/master/images/chart1.png)  
