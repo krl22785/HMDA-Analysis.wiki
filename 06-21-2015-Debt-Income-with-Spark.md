@@ -10,11 +10,13 @@ The DebtIncome.py script had minimal issues.  The only tweak required was handli
 
 ###Debt/Income Slopes
 
-Our analysis of the debt-income ratios can be found [here](https://github.com/krl22785/HMDA-Analysis/blob/master/DebtIncome/debtincome.ipynb).
+Our analysis of the debt-income ratios can be found [here](https://github.com/krl22785/HMDA-Analysis/blob/master/DebtIncome/debtincome.ipynb).  
 
-
-
-
+The first step in our analysis was to find the slope of the debt-to-income ratio over the six year time period for each MSA.  After find the slope for all 400+ MSAs, we explored the relationship to Median Household Income: 
 
 ![Median Household Income](https://github.com/krl22785/HMDA-Analysis/blob/master/images/image1.png)
+
+and Median Household Value.  
+
+![image2](https://github.com/krl22785/HMDA-Analysis/blob/master/images/image2.png)
 
