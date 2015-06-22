@@ -12,3 +12,9 @@ The DebtIncome.py script had minimal issues.  The only tweak required was handli
 
 Our analysis of the debt-income ratios can be found [here](https://github.com/krl22785/HMDA-Analysis/blob/master/DebtIncome/debtincome.ipynb).
 
+
+
+
+
+![Median Household Income](https://github.com/krl22785/HMDA-Analysis/blob/master/images/image1.png)
+
